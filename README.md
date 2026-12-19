@@ -1,43 +1,55 @@
 # Deckloud Notes
 
-Independent native app for [Nextcloud Notes](https://apps.nextcloud.com/apps/notes). It connects directly to the standard Notes app your Nextcloud server already runs, with no extra server plugin, and your notes stay plain `.md` or `.txt` files.
+Your notes from [Nextcloud Notes](https://apps.nextcloud.com/apps/notes) on Mac, Windows and Linux, straight from the Notes app your server already has. Nothing to install on the server, no relay, and your notes stay plain `.md` or `.txt` files. iPhone and iPad are waiting for Apple's review.
 
-This repository holds desktop downloads, update files, `SHA256SUMS.txt`, and the public issue tracker.
+<p align="center">
+  <img src="https://deckloud.com/og/notes-en.png" width="720" alt="Deckloud Notes on a Mac and an iPhone, showing a note with a checklist and the note list">
+</p>
 
-## Status and downloads
+This repository holds the desktop downloads, update files, `SHA256SUMS.txt` and the public issue tracker. More at [deckloud.com/notes](https://deckloud.com/notes/).
 
-| Platform | Status | Download | Requirements |
+## Download
+
+| Platform | Status | Get it | Requirements |
 | --- | --- | --- | --- |
-| Mac (Apple Silicon) | Live (`v0.0.1`) | [macos-arm64-DeckloudNotes.dmg](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/macos-arm64-DeckloudNotes.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized (~48 MB). Intel Macs are not supported. |
-| Mac (Homebrew) | Live (`v0.0.1`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | macOS 14 or later on Apple Silicon |
-| iPhone and iPad | `1.0.0` waiting for Apple review | Coming soon | iOS or iPadOS 17.0 or later |
-| Android | Closed testing build in progress | Coming soon | Android |
-| Linux and Windows | Coming soon | Coming soon | Desktop builds planned next |
+| Mac (Apple Silicon) | Live (`v0.1.2`) | [macos-arm64-DeckloudNotes.dmg](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/macos-arm64-DeckloudNotes.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
+| Mac (Homebrew) | Live (`v0.1.2`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | macOS 14 or later on Apple Silicon |
+| Windows | Live (`v0.1.2`) | [win-x64-DeckloudNotes-Setup.zip](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/win-x64-DeckloudNotes-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
+| Windows (winget) | Waiting for review | `winget install Deckloud.Notes` once [microsoft/winget-pkgs#507914](https://github.com/microsoft/winget-pkgs/pull/507914) is merged | Windows 11 x64 |
+| Linux (Flatpak) | Live (`v0.1.2`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Notes.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
+| Linux x64 and arm64 | Live (`v0.1.2`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-x64-DeckloudNotes-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-arm64-DeckloudNotes-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service provider such as GNOME Keyring. Plain `.tar.gz` archives are in Releases. |
+| iPhone and iPad | `1.0.0` waiting for Apple's review | Coming soon | iOS or iPadOS 17.0 or later |
+| Android | Closed testing waiting for Google Play's review | Coming soon | Android |
 
-On macOS, Deckloud Notes updates itself automatically (or via **Deckloud Notes > Check for Updates**). Every release includes `SHA256SUMS.txt` for verifying downloads.
+The desktop app updates itself on Mac, on Windows when installed with Setup, and on Linux when run from the installer's folder. Flatpak updates with `flatpak update`. Every release includes `SHA256SUMS.txt`.
 
 ## What it does
 
-- **Direct sync with your Nextcloud:** signs in via Nextcloud Login Flow v2 in your browser (supports 2FA, stores credentials in macOS Keychain). No extra server plugin and no Deckloud relay server.
-- **Visible sync state on every note:** tells you clearly whether your text is `On this device`, confirmed `On your Nextcloud` with timestamp, `Waiting` when locked by the web editor (HTTP 423), or in `Two versions`.
-- **Safe offline edits with `If-Match` ETags:** edits made offline save locally first and sync when online. Non-overlapping edits merge automatically by line; edits on the same lines open a side-by-side picker to keep yours, keep the server's, keep both as two notes, or combine them.
-- **Local history and recovery:** keeps up to 20 earlier versions per note locally for 30 days, holds deleted notes in Recently Deleted for 30 days, and exports one note or all notes as Markdown files.
-- **Writing and Mac shortcuts:** Markdown editor with in-place checklists, folders from Nextcloud Notes categories, favourites, live search, photo and file attachments (on Nextcloud Notes 4.12.3+, with automatic 2048 px photo resizing and a **Keep original photos** switch in Settings), a menu bar icon for quick notes and recent notes (can be hidden in Settings), and standard Mac keyboard shortcuts.
+- **Straight to your Nextcloud:** signs in through Nextcloud Login Flow v2 in your browser (two-factor sign-in works) and keeps the sign-in in your system keychain. No server plugin and no Deckloud relay.
+- **Every note shows where its text is:** `On this device`, `On your Nextcloud` with the time, `Waiting` while the note is open in the web editor, or `Two versions`.
+- **Offline edits that never overwrite newer text:** edits save on your computer first and sync when you are back online. Saves send `If-Match`, so a note changed on the server is never silently replaced. Edits on different lines merge; edits on the same lines show both versions side by side, and you choose yours, the server's, both as two notes, or a combined draft.
+- **Earlier versions and undo:** up to 20 earlier versions of each note stay on your computer for 30 days, deleted notes stay in Recently deleted for 30 days, and you can export one note or all of them as Markdown files.
+- **Writing:** a Markdown editor with checklists you tick in place, folders from your Nextcloud Notes categories, favourites, search inside every note, and photos and files (attachments need Nextcloud Notes 4.12.3 or later).
+- **On your computer:** a menu bar or system tray icon for a new note, a new checklist or one of your 5 latest notes (you can hide it in Settings), and keyboard shortcuts.
 
-## Pricing and privacy
+## Free, Pro and organizations
 
-- **Free for 1 Nextcloud account** with reading, writing, offline sync, conflict merge, earlier versions, 30-day Recently Deleted, search, folders, attachments, and Markdown export.
-- **Deckloud Pro** (one-time purchase on desktop) adds multiple Nextcloud accounts and unlocks Pro across Deckloud, Deckloud Calendar, and Deckloud Notes. Existing Deckloud Pro, Deckloud Calendar Pro, and Deckloud organization licenses carry over automatically. Under managed offline organization licenses on Mac, the app makes zero background billing requests to Deckloud.
-- **Privacy:** your notes, titles, folders, photos, files, and server URL go directly between your Mac and your Nextcloud server. Release builds send anonymous usage and error reports to PostHog (never note content, titles, folders, photos, or server URLs), which you can switch off anytime in **Settings > Privacy** or via MDM.
+- **Free with one Nextcloud account:** reading, writing, offline sync, conflict merge, earlier versions, 30 days of Recently deleted, search, folders, photos and files, and Markdown export.
+- **Pro** adds more Nextcloud accounts. One €19 payment (VAT included) unlocks Pro for Deckloud, Deckloud Calendar and Deckloud Notes together on up to two computers. Deckloud Pro or Deckloud Calendar Pro on the same computer carries over automatically, and Pro from Deckloud on iPhone, iPad or Android unlocks your computer with a one-time code.
+- **Organizations:** if your organization has a Deckloud license for its Nextcloud server, Pro turns on for covered members. An offline license in your managed configuration or policy file also turns on Pro with no license check to Deckloud. See [deckloud.com/business](https://deckloud.com/business/).
+
+## Privacy
+
+Your notes, titles, folders, photos, files and server address go directly between your computer and your Nextcloud server. Deckloud never receives them. Release builds send anonymous crash and usage reports to PostHog that never include note text, titles, folders or server addresses; you can turn them off in **Settings > Privacy**, and your organization can turn them off on devices it manages. Details in section 4 of the [privacy policy](https://deckloud.com/privacy/#notes).
 
 ## Other Deckloud apps
 
 - [Deckloud](https://deckloud.com) for Nextcloud Deck ([desktop releases](https://github.com/hweihwang/nextcloud-deck-desktop-releases))
-- [Deckloud Calendar](https://deckloud.com/calendar/) for Nextcloud Calendar, Tasks, and CalDAV ([desktop releases](https://github.com/hweihwang/deckloud-calendar-releases))
-- [Homebrew tap](https://github.com/hweihwang/homebrew-nextcloud-deck) for installing all three Mac apps
+- [Deckloud Calendar](https://deckloud.com/calendar/) for Nextcloud and CalDAV calendars and tasks ([desktop releases](https://github.com/hweihwang/deckloud-calendar-releases))
+- [Homebrew tap](https://github.com/hweihwang/homebrew-nextcloud-deck) for all three Mac apps
 
 ## Source code and support
 
-Deckloud Notes is closed source; this repository holds releases, checksums, and issues. If you hit a sync edge case or bug on your Nextcloud setup, please [open an issue](https://github.com/hweihwang/deckloud-notes-releases/issues) or email [support@deckloud.com](mailto:support@deckloud.com).
+Deckloud Notes is closed source; this repository holds releases, checksums and issues. If you hit a sync edge case or bug on your Nextcloud setup, please [open an issue](https://github.com/hweihwang/deckloud-notes-releases/issues) or email [support@deckloud.com](mailto:support@deckloud.com).
 
 Deckloud is an independent personal project by Hoang Pham and is not affiliated with Nextcloud GmbH.
