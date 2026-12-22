@@ -15,12 +15,12 @@ This repository holds the desktop downloads, update files, `SHA256SUMS.txt` and 
 
 | Platform | Status | Get it | Requirements |
 | --- | --- | --- | --- |
-| Mac (Apple Silicon) | Live (`v0.1.3`) | [macos-arm64-DeckloudNotes.dmg](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/macos-arm64-DeckloudNotes.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
-| Mac (Homebrew) | Live (`v0.1.3`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | macOS 14 or later on Apple Silicon |
-| Windows | Live (`v0.1.3`) | [win-x64-DeckloudNotes-Setup.zip](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/win-x64-DeckloudNotes-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
+| Mac (Apple Silicon) | Live (`v0.1.4`) | [macos-arm64-DeckloudNotes.dmg](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/macos-arm64-DeckloudNotes.dmg) | macOS 14 or later on Apple Silicon. Signed and notarized. Intel Macs are not supported. |
+| Mac (Homebrew) | Live (`v0.1.4`) | `brew install --cask hweihwang/nextcloud-deck/deckloud-notes` | macOS 14 or later on Apple Silicon |
+| Windows | Live (`v0.1.4`) | [win-x64-DeckloudNotes-Setup.zip](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/win-x64-DeckloudNotes-Setup.zip) | Windows 11 x64. Extract and run Setup (unsigned, so SmartScreen may warn). A portable zip is in Releases. |
 | Windows (winget) | Waiting for review | `winget install Deckloud.Notes` once [microsoft/winget-pkgs#507914](https://github.com/microsoft/winget-pkgs/pull/507914) is merged | Windows 11 x64 |
-| Linux (Flatpak) | Live (`v0.1.3`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Notes.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
-| Linux x64 and arm64 | Live (`v0.1.3`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-x64-DeckloudNotes-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-arm64-DeckloudNotes-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service provider such as GNOME Keyring. Plain `.tar.gz` archives are in Releases. |
+| Linux (Flatpak) | Live (`v0.1.4`) | `flatpak install https://deckloud.com/flatpak/com.deckloud.Notes.flatpakref` | x86_64 and arm64. Updates with `flatpak update`. |
+| Linux x64 and arm64 | Live (`v0.1.4`) | [x64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-x64-DeckloudNotes-Setup.tar.gz) · [arm64 Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-arm64-DeckloudNotes-Setup.tar.gz) | Tested on Ubuntu 24.04. Needs GTK 3, WebKitGTK 4.1 and an unlocked Secret Service provider such as GNOME Keyring. Plain `.tar.gz` archives are in Releases. |
 | iPhone and iPad | `1.0.0` waiting for Apple's review | Coming soon | iOS or iPadOS 17.0 or later |
 | Android | Closed testing waiting for Google Play's review | Coming soon | Android |
 
