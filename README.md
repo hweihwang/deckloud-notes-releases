@@ -58,7 +58,7 @@ Notes stay on the server.
 
 ## Pricing
 
-Free with one account. [Pro](https://deckloud.com/pricing/) is €19 once, VAT included, for up to two computers. It adds more accounts and a passcode, and covers Deckloud and Deckloud Calendar.
+Free with one account. Bought inside the app (paid once, VAT included, for up to two computers), [Pro](https://deckloud.com/pricing/) for one app is €39, and Pro for all three apps (Deckloud, Deckloud Calendar and Deckloud Notes) is €59 through 19 March 2027 and €79 from 20 March 2027. It adds more accounts and a passcode.
 
 ## Problems
 
