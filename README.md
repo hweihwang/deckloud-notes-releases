@@ -8,6 +8,7 @@ Deckloud Notes opens your Nextcloud Notes on Mac, Windows, and Linux. This repos
 | Windows x64 | [win-x64-DeckloudNotes-Setup.zip](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/win-x64-DeckloudNotes-Setup.zip) |
 | Linux x64 | [linux-x64-DeckloudNotes-Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-x64-DeckloudNotes-Setup.tar.gz) |
 | Linux ARM64 | [linux-arm64-DeckloudNotes-Setup.tar.gz](https://github.com/hweihwang/deckloud-notes-releases/releases/latest/download/linux-arm64-DeckloudNotes-Setup.tar.gz) |
+| Windows (winget) | `winget install Deckloud.Notes` |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
@@ -58,7 +59,7 @@ Notes stay on the server.
 
 ## Pricing
 
-Free with one account. Bought inside the app (paid once, VAT included, for up to two computers), [Pro](https://deckloud.com/pricing/) for one app is €39, and Pro for all three apps (Deckloud, Deckloud Calendar and Deckloud Notes) is €59 through 19 March 2027 and €79 from 20 March 2027. It adds more accounts and a passcode.
+Free with one account. Bought inside the app (paid once, VAT included), [Pro](https://deckloud.com/pricing/) works on every computer with your Nextcloud and adds more accounts, notes as PDF, a shortcut for a new note from any app, and app lock with a passcode. It is €39 for one app, or €59 through 19 March 2027 and €79 after for all apps (Deckloud, Calendar, Notes, future apps) and up to 4 people at home.
 
 ## Problems
 
